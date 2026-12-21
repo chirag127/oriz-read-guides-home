@@ -1,0 +1,410 @@
+---
+title: "Green homes in India: the complete 2026 guide to energy, water, air, waste and climate-ready living"
+description: "How to make an Indian flat or house cheaper to run and ready for hotter summers, heavier monsoons and polluted winters: passive cooling and Eco-Niwas Samhita, rooftop solar and home EV charging, BEE-rated appliances, rainwater and low-flow fixtures, safe drinking water, four-stream waste and composting, indoor air quality, green building ratings (IGBC, GRIHA, EDGE) and the payback maths."
+slug: green-home-india-guide
+hub: home
+category: environment
+subcategory: green-homes
+tags:
+  - green-homes
+  - energy-efficiency
+  - solar
+  - rainwater
+  - cooling
+  - waste
+  - climate
+type: pillar
+tldr: "A green home in India is first of all a comfortable home that costs less to run. Start with the changes that save the most money and energy: shading and light-coloured roofs to cut heat, BLDC fans and right-sized BEE-rated appliances, LED lights, and fixing leaks and fitting aerators on taps. Add rooftop solar under PM Surya Ghar if you own the roof, and home EV charging on your existing domestic meter or a separate EV connection. Harvest rainwater where you have roof access, test drinking water before buying an RO, segregate waste into four streams under the 2026 rules and compost wet waste. For new builds and renovations, check Eco-Niwas Samhita principles and green ratings such as IGBC and GRIHA, which also earn municipal rebates in some cities."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: false
+sensitive: false
+sources:
+  - https://beeindia.gov.in/
+  - https://www.beestarlabel.com/
+  - https://pmsuryaghar.gov.in/
+  - https://www.powermin.gov.in/static/uploads/2025/07/0778e46ab2a12de26bf3d9f2239db9c1.pdf
+  - https://www.mpcb.gov.in/sites/default/files/standing_orders/SWM_2026.pdf
+  - https://cpcb.nic.in/
+  - https://www.igbc.in/
+  - https://www.grihaindia.org/
+  - https://ndma.gov.in/
+  - https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1961797
+---
+
+> [!NOTE]
+> **Start with what pays for itself**
+>
+> You do not need a new house or a big budget to run a greener home. Most of the best steps in this guide cut electricity, water or repair bills within months or a few years. Rules, subsidies and tariffs differ by state and discom. Last checked: 11 December 2026.
+
+## Who this guide is for
+
+This guide is for anyone running a home in India: a tenant in a 2BHK who wants lower summer bills, a family renovating a resale flat, a society committee planning solar and rainwater, or someone building an independent house.
+
+It ties together the whole environment category. Shorter posts go deeper into each piece:
+
+- [PM Surya Ghar rooftop solar guide](../rooftop-solar-and-energy/pm-surya-ghar-rooftop-solar-guide.md)
+- [EV charging at home in India: rules, load, sockets and tariffs](../rooftop-solar-and-energy/ev-charging-at-home-india.md)
+- [Rainwater harvesting at home in India](../water-and-rainwater/rainwater-harvesting-home-india.md)
+- [Water purifiers in India: RO, UV, UF and TDS explained](../water-and-rainwater/water-purifier-ro-tds-india.md)
+- [Waste segregation at home under the 2026 rules](../waste-and-recycling/waste-segregation-swm-rules-2026.md)
+- [Air quality in India: reading the AQI and protecting your home](../air-quality/air-quality-aqi-home-india.md)
+- [Heatwaves in India: how to keep a home cool](../heat-floods-and-disasters/heatwave-home-cooling-india.md)
+- [Flood preparedness for Indian homes](../heat-floods-and-disasters/flood-preparedness-home-india.md)
+- [India's climate policy: Panchamrit, Net Zero 2070 and what it means for households](../climate-policy/india-climate-policy-panchamrit-net-zero.md)
+- [Snakebite safety at home and in rural India](../nature-and-wildlife/snakebite-safety-home-india-napse.md)
+
+## The green home in five layers
+
+```mermaid
+flowchart TD
+  A[1. Envelope: shade, cool roof, cross-ventilation, no leaks] --> B[2. Efficiency: LEDs, BLDC fans, BEE appliances, tap aerators]
+  B --> C[3. Clean energy: rooftop solar, home EV charging]
+  C --> D[4. Water and waste: rainwater, right-sized purifier, 4-stream waste, compost]
+  D --> E[5. Resilience: clean indoor air, heat and flood readiness]
+```
+
+Always work from layer 1 down. Putting a large solar plant on a house with leaking windows, unshaded west glass and old inefficient ACs wastes money. Cutting demand first shrinks the size and cost of everything else.
+
+## Layer 1: The building envelope and passive cooling
+
+In most of India, keeping heat out is the biggest energy job. A home that blocks sun and moves air well needs far less AC.
+
+### Eco-Niwas Samhita: India's residential energy code
+
+The Bureau of Energy Efficiency (BEE) publishes **Eco-Niwas Samhita**, India's energy conservation building code for residential buildings. It focuses on the building envelope, roofs, walls, windows and ventilation, and sets limits on heat gain while encouraging daylight and natural ventilation. [LIKELY: BEE residential code framework; adoption depends on state and municipal building bye-laws.]
+
+Even in an existing home, its ideas apply directly:
+
+| Measure | What it does | Tenant-friendly? |
+| --- | --- | --- |
+| Cool roof (white reflective paint, china mosaic tiles) | Reflects sun off the terrace, cutting top-floor indoor heat | Needs owner or society consent |
+| Exterior shading (chajjas, bamboo chicks, awnings) | Stops sun before it hits glass | Often yes |
+| Curtains and blinds with light-coloured backing | Reduces heat coming through windows | Yes |
+| Cross-ventilation | Openings on opposite walls let cool night air flush heat out | Free |
+| Sealing gaps around AC rooms | Stops cool air leaking out | Yes |
+| Terrace garden or shade net | Shades the roof slab | Check load and waterproofing first |
+
+More practical steps for peak summer are in [Heatwaves in India: keeping a home cool](../heat-floods-and-disasters/heatwave-home-cooling-india.md).
+
+### Orientation and materials when building or renovating
+
+If you are building an independent house or doing a major renovation:
+
+- **Put fewer, smaller windows on the west** wall, which takes the fiercest afternoon sun. Put living areas on the north and east where you can.
+- **AAC (autoclaved aerated concrete) blocks** or hollow clay blocks insulate better than solid burnt clay bricks and use less mortar and fly ash waste. [LIKELY: common green-building material comparison.]
+- **Double-glazed windows** cut heat and street noise, especially on west and south faces.
+- **Overhangs and recessed windows** shade glass in summer while still letting winter sun in.
+- **Waterproof the terrace** properly before laying a cool-roof finish. See [Waterproofing a terrace, bathroom or wall](../../home-improvement/plumbing-and-waterproofing/waterproofing-terrace-bathroom-india.md).
+
+## Layer 2: Energy-efficient appliances and lighting
+
+Electricity is the largest ongoing footprint and bill in most urban Indian homes.
+
+### Where the electricity goes
+
+In a typical urban middle-class flat in north or west India, **air conditioners and fans** drive the summer peak, **geysers** drive the winter bill, and the **refrigerator** runs all year. [LIKELY]
+
+| Appliance | What to switch to | Typical saving |
+| --- | --- | --- |
+| Old tube lights and CFLs | LED bulbs and battens | High; fast payback |
+| Standard induction ceiling fans (about 70 to 75 W) | BEE 5-star **BLDC fans** (about 28 to 35 W) | Around half the fan power [LIKELY] |
+| Old fixed-speed AC | Right-sized inverter AC with a high **ISEER** rating | Substantial on heavy use |
+| Old single- or double-door fridge | BEE 3- to 5-star inverter fridge, sized to the family | Steady year-round saving |
+| Electric storage geyser left on all day | BEE 5-star geyser on a timer, or a solar water heater | High in winter |
+| Standby loads (set-top boxes, chargers) | Switch off at the wall | Small but free |
+
+For the 2026 AC star table and how to size an AC for your room, see [AC star ratings in India: ISEER explained](../../home-improvement/appliances/ac-star-rating-iseer-india.md).
+
+### The AC temperature rule
+
+BEE recommends setting ACs around **24 degrees Celsius** rather than 18 or 20. Each degree higher cuts AC electricity use noticeably, and pairing an AC at 25 or 26 degrees with a slow BLDC ceiling fan feels just as cool for most people. [LIKELY: BEE advisory.]
+
+> [!TIP]
+> **Clean AC filters every two weeks in summer**
+>
+> A dusty filter blocks airflow and forces the compressor to work longer. Washing the mesh filters takes five minutes and needs no technician.
+
+### Smart plugs and power monitoring
+
+A simple plug-in energy meter costs a few hundred rupees and tells you what an old fridge or geyser really uses. Measure before replacing a working appliance, sometimes an old fridge uses far more than expected, and sometimes a small appliance barely matters.
+
+## Layer 3: Clean energy at home
+
+### Rooftop solar under PM Surya Ghar
+
+If you own an independent house or live in a society with roof access, rooftop solar is one of the strongest financial returns available to a household.
+
+Under **PM Surya Ghar: Muft Bijli Yojana**, central financial assistance for grid-connected residential rooftop solar is:
+
+- 30,000 rupees for 1 kW,
+- 60,000 rupees for 2 kW,
+- 78,000 rupees for 3 kW and above,
+- plus support for group housing societies for common facilities. [LIKELY: official portal; check the current subsidy table.]
+
+<!-- chart: {"type":"bar","title":"PM Surya Ghar central subsidy by system size, rupees","x":"size","y":"subsidy","unit":"rupees","data":"table","$table":{"text":[0]}} -->
+**PM Surya Ghar central subsidy by system size, rupees**
+
+| size | subsidy |
+| --- | ---: |
+| 1 kW | 30000 |
+| 2 kW | 60000 |
+| 3 kW+ | 78000 |
+
+A well-sized net-metered system often pays back in roughly three to five years depending on the state tariff, and panels carry long performance warranties. Full steps, vendor selection and net metering are in [PM Surya Ghar rooftop solar guide](../rooftop-solar-and-energy/pm-surya-ghar-rooftop-solar-guide.md).
+
+[Rooftop solar payback calculator](https://oriz.in/money/solar-payback/)<!-- tool: money solar-payback desc -->: Estimate PM Surya Ghar subsidy, net cost and payback years.
+
+### Solar water heaters
+
+In sunny, non-frosty cities (Bengaluru, Pune, Hyderabad, Ahmedabad), a roof-mounted **solar water heater** supplies hot water most of the year with almost no running cost. Many societies use them for all flats. Keep a small electric backup for cloudy monsoon weeks.
+
+### Electric cooking
+
+Induction cooktops heat the pan directly, waste less heat into the kitchen, produce no combustion fumes indoors, and can run on rooftop solar. Make sure the kitchen socket and wiring are rated for the load and protected by an RCD. See [Home electrical safety in India](../../home-improvement/electrical-and-inverters/home-electrical-safety-rcd-india.md).
+
+### EV charging at home
+
+The Ministry of Power's **2024 EV charging guidelines** allow residential owners to charge electric vehicles at home using their **existing domestic electricity connection** (at the domestic tariff), or to take a **separate metered connection** at a dedicated EV tariff. [LIKELY: MoP guidelines dated 17 September 2024.]
+
+Two-wheelers and most cars used for daily commutes charge overnight on a properly wired 16 A socket or a 3.3 kW to 7.4 kW home charger. Pairing daytime charging with rooftop solar cuts running costs further. The wiring, society permissions and tariff options are in [EV charging at home in India](../rooftop-solar-and-energy/ev-charging-at-home-india.md).
+
+## Layer 4: Water
+
+Many Indian cities face seasonal water shortages and falling groundwater levels. Saving water at home cuts both water bills (especially tanker charges in societies) and the electricity used to pump water.
+
+### Cut water use first
+
+| Fix | Effort | Saving |
+| --- | --- | --- |
+| **Tap aerators** (foam-flow or mist nozzles) | Screw onto taps in minutes; cheap | Cuts tap flow by 30% to 50% or more [LIKELY] |
+| **Dual-flush cisterns** or reducing cistern volume | Easy during repair | Saves litres on every half flush |
+| **Bucket bath** or low-flow showerhead | Habit or cheap fitting | Big reduction vs a high-flow shower |
+| **Fix dripping taps and running flushes** | Washer replacement | Stops hundreds of litres a week |
+| **Full loads** in the washing machine | Habit | Saves water and power |
+| **Sub-metering flats** in societies | Society decision | Consistently cuts building-wide use |
+
+### Drinking water without needless waste
+
+Do not install an RO purifier on treated municipal water that already has low TDS. India's drinking water standard (IS 10500) sets 500 mg/l as the acceptable TDS limit, and the 2023 rules restrict RO use where supplied water already meets the standard. [LIKELY] Use UV or UF where water is low in TDS, and where RO is genuinely needed, reuse the reject water for mopping and flushing. See [Water purifiers in India: RO, UV, UF and TDS](../water-and-rainwater/water-purifier-ro-tds-india.md).
+
+### Rainwater harvesting
+
+A 100 square metre roof in a city with 1,000 mm of annual rainfall receives roughly 1,00,000 litres of rain in a year, of which a large share can be captured after filter and run-off losses. [LIKELY: basic area times rainfall arithmetic.]
+
+- **Storage tanks** supply water for gardening, washing and flushing.
+- **Recharge pits and shafts** replenish groundwater (always filter the water first so you do not pollute the aquifer).
+- Several states and cities mandate rainwater harvesting for plots above a threshold size and offer property tax rebates. See [Rainwater harvesting at home in India](../water-and-rainwater/rainwater-harvesting-home-india.md).
+
+### Greywater reuse in independent houses and societies
+
+Water from baths, basins and washing machines (**greywater**, distinct from toilet **blackwater**) can be filtered and used for gardens and flushing. Many large new housing societies already run a sewage treatment plant (STP) with dual plumbing that sends treated water back to toilet flushes and landscaping. Ask the society whether the STP is maintained properly.
+
+## Layer 5: Waste and composting
+
+India's **Solid Waste Management Rules, 2026** came into force on **1 April 2026**. They require every household to segregate waste at source into **four streams**: wet, dry, sanitary and special care, and give bulk waste generators (including many large housing societies) duties under Extended Bulk Waste Generator Responsibility. [LIKELY: PIB and notified rules.]
+
+| Stream | Home habit |
+| --- | --- |
+| Wet (kitchen and garden) | Compost at home or in the society |
+| Dry (paper, plastic, metal, glass) | Rinse, dry, give to the dry collector or kabadiwala |
+| Sanitary | Wrap and hand over separately |
+| Special care (batteries, bulbs, medicines, paint) | Collect in a box; hand to authorised handlers |
+| E-waste | Authorised recycler or brand take-back |
+
+Composting wet waste cuts household rubbish roughly in half and feeds your balcony or terrace garden for free. See [Waste segregation under the 2026 rules](../waste-and-recycling/waste-segregation-swm-rules-2026.md) and [Composting at home in India](../../gardening/soil-and-composting/composting-at-home-india.md).
+
+## Layer 6: Indoor air and healthier materials
+
+A green home is also a healthy home indoors.
+
+- **Ventilate smartly.** Open windows when outdoor air is clean; keep them shut when AQI is Poor or worse. See [Air quality in India: AQI and your home](../air-quality/air-quality-aqi-home-india.md).
+- **Vent kitchen smoke outside** with a chimney or exhaust fan, and cut back on indoor smoke (incense, mosquito coils, dhoop).
+- **Use low-VOC paints** during renovation. Volatile organic compounds off-gas from some paints, glues and varnishes for weeks.
+- **Prevent damp and mould** with exhaust fans in bathrooms and quick leak repairs. See [Damp and mould in Indian homes](../../home-improvement/plumbing-and-waterproofing/damp-mould-home-india.md).
+- **Avoid harsh chemical pesticides** indoors. See [Termite and pest control at home](../../home-improvement/pest-control/termite-pest-control-home-india.md).
+
+## Layer 7: Climate resilience, heat, floods and nature
+
+India's weather is getting harsher: longer heatwaves, intense short bursts of monsoon rain that flood cities, and erratic winters. [LIKELY: IMD and IPCC assessments.]
+
+### Heat resilience
+
+- Cool roof, window shading, cross-ventilation and one well-cooled room for the hottest hours.
+- Keep an inverter or solar-plus-battery backup for fans during summer power cuts, especially for older family members. See [Heatwaves in India: keeping a home cool](../heat-floods-and-disasters/heatwave-home-cooling-india.md).
+
+### Flood and storm resilience
+
+- Know your locality's flood history before you buy or rent.
+- Keep electrical distribution boards and inverter batteries well above past water levels on ground floors.
+- Clear terrace and balcony drains before the monsoon.
+- Check that your home insurance covers floods, cyclones and storms. Standard **Bharat Griha Raksha** covers them. See [Flood preparedness for Indian homes](../heat-floods-and-disasters/flood-preparedness-home-india.md) and [Home insurance in India](../../home-improvement/home-safety/home-insurance-bharat-griha-raksha.md).
+
+### Living with nature around the home
+
+- Grow native flowering plants on balconies and in society gardens to support bees, butterflies and birds. See [Home gardening in India](../../gardening/monthly-calendar-by-region/home-gardening-india-guide.md).
+- In peri-urban and rural homes, keep yards clear of clutter and rubble, seal gaps under doors, and know what to do in a snakebite emergency. See [Snakebite safety at home and in rural India](../nature-and-wildlife/snakebite-safety-home-india-napse.md).
+
+## Green building certifications in India
+
+If you are buying a new flat or building a house, you may see green-building labels on brochures.
+
+| System | Who runs it | What it checks |
+| --- | --- | --- |
+| **IGBC** (Indian Green Building Council) | Confederation of Indian Industry | Site, water, energy, materials, indoor environment; Certified to Platinum |
+| **GRIHA** (Green Rating for Integrated Habitat Assessment) | GRIHA Council (supported by MNRE and TERI) | India-adapted rating; 1 to 5 stars; also SVAGRIHA for small buildings |
+| **EDGE** (Excellence in Design for Greater Efficiencies) | International Finance Corporation | At least 20% savings in energy, water and embodied energy in materials |
+| **BEE Star Rating for Buildings** | Bureau of Energy Efficiency | Energy performance |
+
+[LIKELY: official bodies' public descriptions.]
+
+### Check the claim, not the brochure
+
+Builders sometimes advertise a "green building" based on pre-certification, then skip features during construction. Ask for the **final certification** or the list of actual built features:
+
+- solar panels for common areas,
+- rainwater harvesting pits,
+- STP with dual plumbing,
+- low-flow fixtures,
+- waste composter,
+- EV charging points in parking,
+- insulated or reflective roof.
+
+### Incentives for green buildings
+
+Several states and municipal corporations offer extra floor space (FSI/FAR) to developers, and some offer **property tax rebates** or faster approvals for certified green homes, solar panels, rainwater harvesting and composting. Some banks also offer slightly lower home loan rates or processing fee waivers on certified green projects. [LIKELY: incentives vary widely by city and lender; check locally.]
+
+## What a tenant can do versus an owner
+
+| Action | Tenant | Flat owner | Independent house owner |
+| --- | --- | --- | --- |
+| LEDs, tap aerators, curtains, AC at 24 C | Yes | Yes | Yes |
+| BLDC fans, BEE appliances, take-with-you purifier | Yes (keep old fans to reinstall) | Yes | Yes |
+| 4-stream waste, balcony composting | Yes | Yes | Yes |
+| Air purifier, weatherstripping | Yes | Yes | Yes |
+| Cool roof, rainwater harvesting, STP upkeep | Push the society | Vote in the society AGM | Do directly |
+| Rooftop solar | Ask landlord or community solar where available | Society solar for common areas | PM Surya Ghar |
+| Home EV charger | Landlord and society permission | Society permission | Direct |
+
+## The payback order: where to spend first
+
+| Priority | Action | Cost | Payback |
+| --- | --- | --- | --- |
+| 1 | AC at 24 C, clean filters, switch off standby, fix leaks | Almost zero | Immediate |
+| 2 | LEDs, tap aerators, window shading | Very low | Months |
+| 3 | BLDC ceiling fans replacing old heavy-use fans | Low | About 1 to 2 years [GUESS] |
+| 4 | Cool roof paint on a hot top floor | Low to medium | 1 to 3 summers [GUESS] |
+| 5 | Right-sized BEE 5-star AC or fridge when replacing old units | Medium | 2 to 5 years [GUESS] |
+| 6 | Rooftop solar with PM Surya Ghar subsidy | Medium to high | Roughly 3 to 5 years [LIKELY] |
+| 7 | Rainwater harvesting tank or recharge pit | Medium | Depends on tanker and water costs |
+
+[GUESS for payback ranges except where marked; actual payback depends on your electricity tariff, usage hours and city.]
+
+[Home loan EMI calculator](https://oriz.in/money/emi/)<!-- tool: money emi desc -->: Check monthly EMI, total interest and prepayment savings.
+
+## How households fit into India's climate goals
+
+India's **Panchamrit** targets include 500 GW of non-fossil electricity capacity by 2030, a 45 percent cut in emissions intensity of GDP by 2030, and **Net Zero by 2070**. [LIKELY: PIB and India's updated NDC.] Residential cooling, appliances, rooftop solar and two- and four-wheeler electrification are major parts of that shift. The national picture is in [India's climate policy: Panchamrit and Net Zero 2070](../climate-policy/india-climate-policy-panchamrit-net-zero.md).
+
+## What a housing society can do together
+
+Many big savings only happen at the building level:
+
+1. **Common-area solar** for lifts, water pumps and corridor lights, using the society subsidy under PM Surya Ghar.
+2. **LEDs with motion sensors** in corridors, staircases and basements.
+3. **Rainwater recharge pits** cleaned every May before the monsoon.
+4. **On-site wet-waste composter** to meet the 2026 bulk waste generator rules.
+5. **Individual water sub-meters** for every flat.
+6. **Shared EV charging policy** so residents can install chargers safely without overloading the transformer.
+7. **STP maintenance** and reusing treated water for flushing and gardens.
+
+Bring a cost-and-payback sheet to the Annual General Meeting. Societies approve projects that lower the monthly maintenance bill. See [Housing society maintenance charges and GST](../../renting-societies/housing-societies/housing-society-maintenance-charges-gst.md).
+
+## A worked example: one 2BHK flat, before and after
+
+Take a family of four in a 2BHK on the top floor of a society in Pune. They own the flat, run two ACs in summer, and pay for tanker water in April and May. The numbers below are illustrative, to show the order of effort and saving, not a quote. [GUESS: figures assume a domestic tariff of about 8 rupees per unit and typical usage.]
+
+| Step | What they did | Rough cost | What changed |
+| --- | --- | --- | --- |
+| 1 | AC set to 25 C, filters washed every two weeks, curtains with light backing on west windows | Almost nothing | Summer bill down noticeably in the first month |
+| 2 | All remaining tube lights and bulbs changed to LED | Low | Small but permanent saving |
+| 3 | Four ceiling fans that run 14 hours a day changed to BEE 5-star BLDC fans | Low to medium | Fan electricity roughly halved |
+| 4 | Society painted the terrace with reflective cool-roof coating after fixing the waterproofing | Shared across flats | Top-floor rooms noticeably cooler in May |
+| 5 | Tap aerators on kitchen and basin taps; one running flush fixed | Very low | Less water drawn from the tank; fewer tanker trips across the building |
+| 6 | Wet waste composted on the balcony; dry waste sold to the kabadiwala | Low | Half the household rubbish no longer goes to the bin |
+| 7 | Water tested: municipal supply with low TDS, so a UV purifier replaced a plan to buy RO | Lower than RO | No reject water wasted |
+| 8 | Society installed common-area solar for pumps and lifts under the group housing support | Shared | Lower maintenance bill for every flat |
+
+The family did not buy anything expensive for themselves. The biggest gains came from cheap habits, the right-sized fans, and two society-level projects.
+
+> [!TIP]
+> **Measure before and after**
+>
+> Write down the meter reading on the first of every month for a year. It is the simplest way to see which change worked. Many discoms also show monthly usage history in their app.
+
+## Frequently asked questions
+
+**Is a green home more expensive to build?**
+Often only a little. Many of the biggest gains, such as orientation, shading, window size on the west wall and a cool roof, cost little extra when designed in from the start. Solar, rainwater systems and better glazing add cost but pay back over time. [LIKELY: green building councils report modest cost premiums; actual cost depends on the design.]
+
+**Do I need a certification to have a green home?**
+No. IGBC, GRIHA and EDGE certify buildings, mostly for developers. A household can follow the same principles without any label.
+
+**Are BLDC fans worth it if I already have working fans?**
+For fans that run many hours a day, usually yes, because a 5-star BLDC fan uses roughly half the power. For a fan used an hour a day, the payback is slow. Replace the heaviest-use fans first.
+
+**Should I buy an inverter AC even for light use?**
+Inverter ACs save most when they run long hours at part load. For a room used a few hours a week, a well-rated fixed-speed unit can be fine. Check the ISEER on the label and size the AC to the room. See [AC star ratings in India](../../home-improvement/appliances/ac-star-rating-iseer-india.md).
+
+**Can a tenant get rooftop solar?**
+Usually not directly, because the roof belongs to the owner or the society. A tenant can ask the society to install common-area solar, which lowers maintenance charges for everyone.
+
+**Does composting on a balcony smell?**
+A well-run compost bin with enough dry material (dry leaves, shredded cardboard or cocopeat) smells of soil, not rot. A bad smell means it is too wet. See [Composting at home in India](../../gardening/soil-and-composting/composting-at-home-india.md).
+
+**Is RO water bad for health?**
+RO water is safe to drink. The problem is waste: RO sends a large share of water to the drain and removes minerals you may not need removed. Use RO only when your water's TDS or contaminants need it.
+
+## India and the world
+
+| Place | Main home energy challenge | Policy tool |
+| --- | --- | --- |
+| India | Cooling, appliances, water, urban air and waste | BEE star labels, Eco-Niwas Samhita, PM Surya Ghar, SWM Rules 2026 |
+| European Union | Winter heating, insulation | Energy Performance Certificates mandatory on sale and rent [LIKELY] |
+| United States | Heating and cooling | Energy Star labels, federal and state rebates [LIKELY] |
+| Australia | Cooling and solar | Rooftop solar on a large share of houses; NatHERS home energy ratings [LIKELY] |
+| Singapore | Tropical cooling | BCA Green Mark scheme for buildings [LIKELY] |
+
+Because India is still building a huge share of the homes that will stand in 2050, designing new homes for heat and efficiency now is far cheaper than retrofitting them later.
+
+## A one-page checklist
+
+- [ ] Roof and west windows shaded; gaps around AC rooms sealed
+- [ ] All lights LED; heavy-use fans upgraded to BLDC
+- [ ] ACs set around 24 to 26 C with filters cleaned regularly
+- [ ] Tap aerators fitted; dripping taps and flushes fixed
+- [ ] Drinking water tested; RO used only where TDS or contaminants need it
+- [ ] Rainwater harvesting checked or planned; drains cleared before monsoon
+- [ ] Four-stream waste bins set up; wet waste composted
+- [ ] Kitchen and bathroom exhausts vented outside; AQI tracked in winter
+- [ ] Rooftop solar and home EV charging evaluated where feasible
+- [ ] Heatwave and flood kit ready; home insurance checked
+
+## Related reading
+
+- [PM Surya Ghar rooftop solar guide](../rooftop-solar-and-energy/pm-surya-ghar-rooftop-solar-guide.md)
+- [EV charging at home in India](../rooftop-solar-and-energy/ev-charging-at-home-india.md)
+- [Rainwater harvesting at home in India](../water-and-rainwater/rainwater-harvesting-home-india.md)
+- [Water purifiers in India: RO, UV, UF and TDS](../water-and-rainwater/water-purifier-ro-tds-india.md)
+- [Waste segregation at home under the 2026 rules](../waste-and-recycling/waste-segregation-swm-rules-2026.md)
+- [Air quality in India: AQI and your home](../air-quality/air-quality-aqi-home-india.md)
+- [Heatwaves in India: keeping a home cool](../heat-floods-and-disasters/heatwave-home-cooling-india.md)
+- [Flood preparedness for Indian homes](../heat-floods-and-disasters/flood-preparedness-home-india.md)
+- [India's climate policy: Panchamrit and Net Zero 2070](../climate-policy/india-climate-policy-panchamrit-net-zero.md)
+- [Snakebite safety at home and in rural India](../nature-and-wildlife/snakebite-safety-home-india-napse.md)
+
+## How this guide was checked
+
+Policy and scheme details were checked on 11 December 2026 against the Bureau of Energy Efficiency, PM Surya Ghar portal material, the Ministry of Power's 2024 EV charging guidelines, the Solid Waste Management Rules 2026 releases, PIB releases on Panchamrit and India's updated NDC, and public descriptions of IGBC and GRIHA. Payback ranges are illustrative and marked [GUESS] or [LIKELY]. The full list of URLs is in this page's sources.

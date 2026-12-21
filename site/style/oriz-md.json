@@ -1,0 +1,11 @@
+{
+  "topic": "style",
+  "name": "Style",
+  "summary": "Clothing and fit, skincare, hair, grooming, jewellery and shopping.",
+  "linkForm": "/blog/{slug}/",
+  "alerts": {
+    "NOTE": "info",
+    "TIP": "tip",
+    "WARNING": "warning"
+  }
+}

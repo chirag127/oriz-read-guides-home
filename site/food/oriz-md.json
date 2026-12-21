@@ -1,0 +1,14 @@
+{
+  "topic": "food",
+  "name": "Food",
+  "summary": "Technique, Indian regional cooking, labels and safety, kitchen gear.",
+  "linkForm": "/blog/{slug}/",
+  "alerts": {
+    "TIP": "tip",
+    "WARNING": "warn"
+  },
+  "notAdviceAlert": {
+    "health": "General information, not medical advice",
+    "legal": "General consumer information, not legal advice"
+  }
+}

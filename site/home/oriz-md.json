@@ -1,0 +1,11 @@
+{
+  "topic": "home",
+  "name": "Home and land",
+  "summary": "Buying and renting, land records, home improvement, farming and climate.",
+  "linkForm": "/blog/{slug}/",
+  "alerts": {
+    "NOTE": "note",
+    "TIP": "tip",
+    "WARNING": "warning"
+  }
+}
