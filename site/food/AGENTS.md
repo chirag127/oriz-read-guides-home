@@ -1,48 +1,32 @@
 # Oriz Food & Cooking: agent instructions
 
-Static blog hub for Indian cooking science, FSSAI food labels, cookware safety, fermentation,
-regional dishes and dining rights, served at `oriz.in/blog/food/`.
-
-Read `okf/index.md` first for architecture, commands and editorial decisions.
-
-## Location
-
-- Repository: `chirag127/oriz-blog-food`.
-- It is a Git submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-food/`.
-- `oriz-guides` is itself a submodule of the top umbrella `chirag127/oriz-root` at `guides/`.
-- Shared blog assets (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy
-  and blog rules, the new-hub template) live in `oriz-guides`, not here.
-- The hub is self-contained: nothing here uses a relative path outside the repo. The shared kit
-  comes from `vendor/*.tgz`.
-
-## Stack
-
-- Astro 7 static output (`base: /blog/food`, `trailingSlash: always`), MDX via `@astrojs/mdx`, React islands via `@astrojs/react`.
-- Shell and tokens from `@chirag127/oriz-shell` and `@chirag127/oriz-design` (file: links to ../../../../../../../oriz-misc/subs/oriz-kit/packages). Look copies oriz-finance: full width, left category sidebar, auto-fit card grid.
-- Build with npm on Windows: `npm install --legacy-peer-deps`, `npm run build` (output in dist/).
-- Charts use lazy-loaded Recharts (`components/mdx/Chart.tsx` + `ChartView.tsx`) with an accessible data table toggle.
-- Diagrams use lazy-loaded Mermaid (`components/mdx/Mermaid.tsx`).
-- Static-only Cloudflare Worker (`wrangler.jsonc`, `assets.base_path: "/blog/food"`, `not_found_handling: "404-page"`, no `main` script).
-
 ## Commands
 
-| Job | Command | Healthy output (tail) |
-| --- | --- | --- |
-| Type-check | `npm run typecheck` | exit 0, no errors |
-| Lint and format | `npm run lint` | `Checked N files in ...ms. No fixes applied.` |
-| Unit tests | `npm run test` | `Test Files  1 passed (1)` |
-| Build | `npm run build` | Pagefind `Finished in ... seconds` |
-| JS budget | `npm run check:budget` | `Budget OK (limit 300 KB gzip per page, N pages)` |
-| File count | `npm run check:files` | `File count OK: N files in out/ (limit 19000).` |
-| Local preview | `npm run preview` | `Serving ... at http://127.0.0.1:4322/blog/food/` |
-| Deploy | `npm run deploy` | workers.dev URL |
+Run in `.`; commands come from `package.json`.
+
+- Install: `npm install --legacy-peer-deps`.
+- dev: `npm run dev`.
+- build: `npm run build`.
+- typecheck: `npm run typecheck`.
+- check: `npm run check`.
+- lint: `npm run lint`.
+- test: `npm run test`.
+- check:budget: `npm run check:budget`.
+- preview: `npm run preview`.
+
+## Ownership
+
+- This scope is `subs/oriz-read/subs/oriz-read-guides/subs/oriz-read-guides-home/site/food` inside the ORIZ family.
+- Repository knowledge: [okf/index.md](../../okf/index.md).
+- Family instructions: [oriz-site AGENTS.md](../../../../../../../../AGENTS.md).
+- Workspace standards: [C:/ws/AGENTS.md](../../../../../../../../../../../../AGENTS.md).
+- Parent bundle: [okf/index.md](../../okf/index.md).
+- Parent instructions: [AGENTS.md](../../../../AGENTS.md).
+- Put implementation details and review lessons in the owning repository bundle. Work in the child first, then update parent Git pointers bottom-up.
 
 ## Rules
 
-- Keep first-load JS at or under 300 KB gzip per page (`npm run check:budget`). Heavy visual libraries (Recharts, Mermaid, cmdk/Pagefind) must stay dynamically imported.
-- Keep `out/` under 19,000 files (`npm run check:files`).
-- No runtime AI calls on blog pages. TL;DR, related posts and glossary popovers are build-time only.
-- Frontmatter `sensitive: true` disables ads on that page.
-- Nothing in the layout is sticky.
-- Posts live in `content/<category>/<subcategory>/<slug>.mdx` and render at flat `/blog/food/<slug>/`.
-- Keep `okf/` in OKF v0.3 format. Never create `CLAUDE.md` or `log.md`.
+- Keep content in the owning area or site package. Family-wide feeds, taxonomy, and cross-hub rules belong to oriz-read-guides.
+- Cite dated primary sources for money, health, government, and legal claims. Do not fabricate authors, checks, or data.
+- Use the shared shell. Keep URL prefixes, canonicals, sitemaps, and redirects consistent with the umbrella route table.
+- Keep credentials out of tracked files. Preserve existing child work. Do not create CLAUDE.md or log.md.
