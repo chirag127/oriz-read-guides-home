@@ -49,7 +49,7 @@ const jsonLd = buildPostJsonLd({ title: post.title, description: post.descriptio
       <p class="mt-3 text-lg text-muted-foreground">{post.description}</p>
       <p class="mt-3 text-sm text-muted-foreground">By {post.author}. Checked <time datetime={post.lastChecked}>{post.lastChecked}</time>. Updated <time datetime={post.updated}>{post.updated}</time>. {post.readingMinutes} min read ({post.wordCount.toLocaleString('en-IN')} words).</p>
     </header>
-    <div class="blog-prose prose prose-neutral max-w-none dark:prose-invert">
+    <div class="blog-prose oriz-reading prose prose-neutral max-w-none dark:prose-invert">
       <Content components={mdxComponents} />
     </div>
     {post.tags.length > 0 && (

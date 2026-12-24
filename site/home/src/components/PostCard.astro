@@ -10,13 +10,13 @@ const { post } = Astro.props
 const sub = getSubcategory(post.category, post.subcategory)
 const cat = getCategory(post.category)
 ---
-<Card size="sm" className="group relative h-full gap-2 hover:bg-muted/50">
+<Card size="sm" className="group relative h-full min-w-0 gap-2 hover:bg-muted/50 focus-within:ring-2 focus-within:ring-ring">
   <CardHeader>
     <div class="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
       {post.type === 'pillar' && <Badge>Guide</Badge>}
       <span>{sub?.title ?? cat?.title}</span><span aria-hidden="true">·</span><span>{post.readingMinutes} min read</span>
     </div>
-    <CardTitle className="text-lg leading-snug"><h3><a href={postHref(post.slug)} class="after:absolute after:inset-0 group-hover:underline">{post.title}</a></h3></CardTitle>
+    <CardTitle className="min-w-0 text-lg leading-snug"><h3><a href={postHref(post.slug)} class="after:absolute after:inset-0 group-hover:underline">{post.title}</a></h3></CardTitle>
   </CardHeader>
   <CardContent>
     <CardDescription className="line-clamp-3">{post.description}</CardDescription>

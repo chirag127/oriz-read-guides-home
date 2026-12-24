@@ -12,7 +12,7 @@ interface Props {
 const { post, showCategory = true } = Astro.props
 const category = getCategory(post.category)
 ---
-<Card size="sm" className="group relative h-full gap-0 px-4 transition-colors hover:bg-muted">
+<Card size="sm" className="group relative h-full min-w-0 gap-0 px-4 transition-colors hover:bg-muted motion-reduce:transition-none">
 <article>
   <div class="mb-2 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
     {post.type === 'pillar' && (<Badge>Pillar guide</Badge>)}

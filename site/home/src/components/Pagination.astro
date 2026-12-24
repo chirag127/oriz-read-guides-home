@@ -4,8 +4,8 @@ import { pageHref } from '../../lib/posts'
 interface Props { base: string; page: number; totalPages: number }
 const { base, page, totalPages } = Astro.props
 const pages = Array.from({ length: totalPages }, (_, i) => i + 1)
-const cls = buttonVariants({ variant: 'outline' })
-const current = buttonVariants({ variant: 'default' })
+const cls = buttonVariants({ variant: 'ghost' }) + ' rounded-md'
+const current = cls + ' bg-accent text-accent-foreground'
 ---
 {totalPages > 1 && (
   <nav aria-label="Pagination" class="mt-6 flex flex-wrap items-center gap-2">

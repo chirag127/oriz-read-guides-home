@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: Oriz food blog hub knowledge
 description: Content layout, frontmatter contract and editorial decisions for the food and cooking hub at oriz.in/blog/food/.
-license: "AGPL-3.0-or-later"
+license: "MIT"
 ---
 
 # Oriz food blog hub knowledge

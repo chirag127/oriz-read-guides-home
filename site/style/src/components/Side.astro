@@ -14,12 +14,12 @@ const { toc = [], category = '', sub = '' } = Astro.props as Props
 const posts = getPosts()
 const cats = activeCategories(posts)
 ---
-<Button type="button" id="side-open" variant="outline" className="mb-4 lg:hidden" aria-controls="side" aria-expanded="false">Topics and contents</Button>
+<Button type="button" id="side-open" variant="ghost" className="mb-4 min-h-11 self-start lg:hidden" aria-controls="side" aria-expanded="false">Topics and contents</Button>
 <div id="side-backdrop" class="fixed inset-0 z-40 hidden bg-black/50 lg:hidden" aria-hidden="true"></div>
-<aside id="side" aria-label="Style guide navigation" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r bg-background p-4 transition-transform lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:rounded-xl lg:border lg:bg-card">
+<aside id="side" aria-label="Style guide navigation" class="fixed inset-y-0 left-0 z-50 w-72 max-w-[calc(100vw-2rem)] -translate-x-full overflow-y-auto overscroll-contain border-r bg-background p-4 transition-transform motion-reduce:transition-none lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:bg-transparent">
   <div class="mb-3 flex items-center justify-between lg:hidden">
     <span class="font-semibold">Menu</span>
-    <Button type="button" id="side-close" variant="outline" size="sm">Close</Button>
+    <Button type="button" id="side-close" variant="ghost" className="min-h-11">Close</Button>
   </div>
   {toc.length > 0 && (
     <nav aria-label="On this page" class="mb-5" data-pagefind-ignore="all">
@@ -37,7 +37,7 @@ const cats = activeCategories(posts)
         <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
           <li><a href={withBase(categoryHref(c.id))} class="block rounded-md px-2 py-1 text-sm hover:bg-muted">All {c.short.toLowerCase()}</a></li>
           {activeSubcategories(posts, c).map(({ sub: s, count }) => (
-            <li><a href={withBase(subcategoryHref(c.id, s.id))} aria-current={s.id === sub && c.id === category ? 'page' : undefined} class:list={['flex items-center justify-between gap-2 rounded-md px-2 py-1 text-sm hover:bg-muted', s.id === sub && c.id === category && 'bg-primary text-primary-foreground hover:bg-primary']}><span>{s.title}</span><span class="text-xs opacity-70">{count}</span></a></li>
+            <li><a href={withBase(subcategoryHref(c.id, s.id))} aria-current={s.id === sub && c.id === category ? 'page' : undefined} class:list={['flex items-center justify-between gap-2 rounded-md px-2 py-1 text-sm hover:bg-muted', s.id === sub && c.id === category && 'bg-muted font-medium']}><span class="min-w-0">{s.title}</span><span class="shrink-0 text-xs tabular-nums text-muted-foreground">{count}</span></a></li>
           ))}
         </ul>
       </details>
@@ -52,11 +52,33 @@ const cats = activeCategories(posts)
 <script is:inline>
   (function () {
     var side = document.getElementById('side'), bd = document.getElementById('side-backdrop'), o = document.getElementById('side-open'), c = document.getElementById('side-close')
-    if (!side || !o) return
-    function set(v) { side.classList.toggle('-translate-x-full', !v); bd.classList.toggle('hidden', !v); o.setAttribute('aria-expanded', String(v)) }
+    if (!side || !bd || !o || !c) return
+    var desktop = window.matchMedia('(min-width: 64rem)')
+    function set(v, restoreFocus) {
+      side.classList.toggle('-translate-x-full', !v)
+      bd.classList.toggle('hidden', !v || desktop.matches)
+      side.inert = !v && !desktop.matches
+      o.setAttribute('aria-expanded', String(v))
+      if (v && !desktop.matches) c.focus()
+      if (!v && restoreFocus && !desktop.matches) o.focus()
+    }
+    set(false)
+    desktop.addEventListener('change', function () { set(false) })
     o.addEventListener('click', function () { set(true) })
-    c.addEventListener('click', function () { set(false) })
-    bd.addEventListener('click', function () { set(false) })
-    side.querySelectorAll('nav:first-of-type a').forEach(function (a) { a.addEventListener('click', function () { set(false) }) })
+    c.addEventListener('click', function () { set(false, true) })
+    bd.addEventListener('click', function () { set(false, true) })
+    side.addEventListener('keydown', function (event) {
+      if (desktop.matches || o.getAttribute('aria-expanded') !== 'true') return
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        set(false, true)
+      } else if (event.key === 'Tab') {
+        var items = Array.from(side.querySelectorAll('a[href], button, summary')).filter(function (el) { return el.getClientRects().length > 0 })
+        var first = items[0], last = items[items.length - 1]
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus() }
+        if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus() }
+      }
+    })
+    side.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false, true) }) })
   })()
 </script>

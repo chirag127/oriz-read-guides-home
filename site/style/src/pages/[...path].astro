@@ -92,7 +92,7 @@ if (found.kind === 'post') {
       <p class="mt-3 text-sm text-muted-foreground" data-pagefind-ignore="all">By {postData.author} · {postData.readingMinutes} min read · Updated {formatDate(postData.updated)} · Facts last checked {formatDate(postData.lastChecked)}</p>
     </header>
     {pillar && <p class="mt-4 text-sm" data-pagefind-ignore="all">Part of the pillar guide <a href={withBase(`/${pillar.slug}/`)} class="font-medium underline underline-offset-4">{pillar.title}</a>.</p>}
-    <div class="oz-prose prose prose-neutral mt-6 max-w-none dark:prose-invert prose-a:underline-offset-4" set:html={html} />
+    <div class="oz-prose oriz-reading prose prose-neutral mt-6 max-w-none dark:prose-invert prose-a:underline-offset-4" set:html={html} />
     <section aria-label="About this post" class="mt-8 rounded-lg border p-4 text-sm text-muted-foreground" data-pagefind-ignore="all">
       Written by {AUTHOR_NAME} for {SITE_NAME}. General information only, not medical, legal or financial advice. Rules and prices change, so check the official source before you act. Published {formatDate(postData.published)}.
     </section>

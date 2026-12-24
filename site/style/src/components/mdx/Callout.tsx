@@ -5,9 +5,9 @@ import type { ReactNode } from 'react';
 type CalloutType = 'info' | 'tip' | 'warning';
 
 const STYLES: Record<CalloutType, string> = {
-  info: 'border-sky-600 bg-sky-50 dark:border-sky-400 dark:bg-sky-950/40',
-  tip: 'border-emerald-600 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-950/40',
-  warning: 'border-amber-600 bg-amber-50 dark:border-amber-400 dark:bg-amber-950/40',
+  info: 'border-border bg-muted',
+  tip: 'border-primary bg-muted',
+  warning: 'border-foreground bg-muted',
 };
 
 const ICONS: Record<CalloutType, ReactNode> = {

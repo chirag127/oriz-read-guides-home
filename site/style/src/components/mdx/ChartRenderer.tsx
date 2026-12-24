@@ -43,9 +43,9 @@ export default function ChartRenderer({ spec }: { readonly spec: ChartSpec }) {
           <Line
             type="monotone"
             dataKey={spec.y}
-            stroke="var(--chart-1)"
+            stroke="var(--primary)"
             strokeWidth={2.5}
-            dot={{ r: 3, fill: 'var(--chart-1)' }}
+            dot={{ r: 3, fill: 'var(--primary)' }}
             isAnimationActive={!reduced}
           />
         </LineChart>
@@ -55,7 +55,7 @@ export default function ChartRenderer({ spec }: { readonly spec: ChartSpec }) {
           <XAxis dataKey={spec.x} tick={AXIS} stroke="var(--border)" interval={0} />
           <YAxis tick={AXIS} stroke="var(--border)" width={56} tickFormatter={tick} />
           <Tooltip {...TOOLTIP} formatter={format} cursor={{ fill: 'var(--accent)' }} />
-          <Bar dataKey={spec.y} fill="var(--chart-1)" radius={[4, 4, 0, 0]} isAnimationActive={!reduced} />
+          <Bar dataKey={spec.y} fill="var(--primary)" radius={[4, 4, 0, 0]} isAnimationActive={!reduced} />
         </BarChart>
       )}
     </ResponsiveContainer>

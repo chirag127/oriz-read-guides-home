@@ -130,7 +130,7 @@ const checklist = post ? extractChecklist(post.body) : []
       </article>
       {headings.length > 0 && (
         <aside class="hidden w-60 shrink-0 xl:block" aria-label="On this page">
-          <nav class="sticky top-6 text-sm" aria-label="On this page">
+          <nav class="text-sm" aria-label="On this page">
             <p class="mb-2 font-semibold">On this page</p>
             <ul class="space-y-1 border-l">{headings.map((h) => <li><a href={`#${h.slug}`} class:list={['-ml-px block border-l border-transparent py-1 pr-2 text-muted-foreground hover:border-foreground hover:text-foreground', h.depth >= 3 ? 'pl-6' : 'pl-3']}>{h.text}</a></li>)}</ul>
           </nav>
@@ -146,8 +146,8 @@ const checklist = post ? extractChecklist(post.body) : []
       </div>
       {activeCat && activeCat.subcategories.length > 0 && (
         <nav aria-label="Subcategories" class="mt-4 flex flex-wrap gap-2">
-          <a href={categoryHref(activeCat.slug)} aria-current={!lsub ? 'page' : undefined} class={cn(buttonVariants({ variant: !lsub ? 'default' : 'outline', size: 'sm' }), 'rounded-full')}>All</a>
-          {activeCat.subcategories.map((s) => <a href={subcategoryHref(activeCat.slug, s.slug)} aria-current={lsub?.slug === s.slug ? 'page' : undefined} class={cn(buttonVariants({ variant: lsub?.slug === s.slug ? 'default' : 'outline', size: 'sm' }), 'rounded-full')}>{s.title} <span class="opacity-70">({s.count})</span></a>)}
+          <a href={categoryHref(activeCat.slug)} aria-current={!lsub ? 'page' : undefined} class={cn(buttonVariants({ variant: 'ghost', size: 'sm' }), 'h-auto max-w-full whitespace-normal rounded-md py-2 text-left', !lsub && 'bg-accent text-accent-foreground')}>All</a>
+          {activeCat.subcategories.map((s) => <a href={subcategoryHref(activeCat.slug, s.slug)} aria-current={lsub?.slug === s.slug ? 'page' : undefined} class={cn(buttonVariants({ variant: 'ghost', size: 'sm' }), 'h-auto max-w-full whitespace-normal rounded-md py-2 text-left', lsub?.slug === s.slug && 'bg-accent text-accent-foreground')}>{s.title} <span class="opacity-70">({s.count})</span></a>)}
         </nav>
       )}
       <div class="mt-6"><PostGrid posts={slice.items} /></div>

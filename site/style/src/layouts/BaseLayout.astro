@@ -38,7 +38,6 @@ const cats = activeCategories(getPosts()).map(({ category: c }) => ({
 const nav = [
   { label: 'Guides', href: withBase('/') },
   { label: 'Glossary', href: withBase('/glossary/') },
-  { label: 'Search', href: withBase('/search/') },
   { label: 'All blogs', href: 'https://oriz.in/blog/' },
 ]
 const more = [
@@ -75,7 +74,8 @@ const guide = {
   credit="General information, not medical, legal or financial advice."
   {...guide}
 >
-  <div class="flex w-full flex-col lg:flex-row lg:gap-8">
+  <slot name="head" slot="head" />
+  <div class="flex min-w-0 w-full flex-col lg:flex-row lg:gap-8">
     <Side toc={toc} category={category} sub={sub} />
     <article class="min-w-0 flex-1" data-pagefind-body={pagefindBody ? '' : undefined}>
       <slot />

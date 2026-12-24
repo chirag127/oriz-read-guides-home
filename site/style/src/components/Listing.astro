@@ -1,5 +1,4 @@
 ---
-import { badgeVariants } from '@chirag127/oriz-shell/ui/badge'
 import { buttonVariants } from '@chirag127/oriz-shell/ui/button'
 import PostCard from '~/components/PostCard.astro'
 import type { Post } from '~/lib/content/load'
@@ -22,9 +21,9 @@ const { title, description, crumbs, posts, page, base, chips = [], chipsLabel = 
 const pages = pageCount(posts.length, PAGE_SIZE)
 const shown = paginate(posts, page, PAGE_SIZE)
 const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))]'
-const pill = buttonVariants({ variant: 'outline' })
-const pillActive = buttonVariants({ variant: 'default' })
-const chipClass = badgeVariants({ variant: 'outline' }) + ' h-7 gap-2 px-3 text-sm hover:bg-muted'
+const pageLink = buttonVariants({ variant: 'ghost' })
+const pageCurrent = pageLink + ' bg-muted font-medium'
+const chipClass = pageLink + ' h-auto min-h-11 max-w-full gap-2 whitespace-normal text-left [overflow-wrap:anywhere] md:min-h-9'
 ---
 <nav aria-label="Breadcrumb" class="mb-3 text-sm text-muted-foreground" data-pagefind-ignore="all">
   {crumbs.map((c, i) => (<>{i > 0 && ' / '}{c.href ? <a href={c.href} class="hover:underline">{c.title}</a> : <span aria-current="page">{c.title}</span>}</>))}
@@ -46,10 +45,10 @@ const chipClass = badgeVariants({ variant: 'outline' }) + ' h-7 gap-2 px-3 text-
 </section>
 {pages > 1 && (
   <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2" data-pagefind-ignore="all">
-    {page > 1 && <a href={withBase(listingPath(base, page - 1))} rel="prev" class={pill}>Newer</a>}
+    {page > 1 && <a href={withBase(listingPath(base, page - 1))} rel="prev" class={pageLink}>Newer</a>}
     {Array.from({ length: pages }, (_, i) => i + 1).map((n) => n === page
-      ? <span aria-current="page" class={pillActive}>{n}</span>
-      : <a href={withBase(listingPath(base, n))} class={pill} aria-label={`Page ${n}`}>{n}</a>)}
-    {page < pages && <a href={withBase(listingPath(base, page + 1))} rel="next" class={pill}>Older</a>}
+      ? <span aria-current="page" class={pageCurrent}>{n}</span>
+      : <a href={withBase(listingPath(base, n))} class={pageLink} aria-label={`Page ${n}`}>{n}</a>)}
+    {page < pages && <a href={withBase(listingPath(base, page + 1))} rel="next" class={pageLink}>Older</a>}
   </nav>
 )}

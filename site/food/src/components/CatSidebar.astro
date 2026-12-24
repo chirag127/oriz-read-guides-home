@@ -13,18 +13,18 @@ const { currentCategory = '', currentSub = '', toc = [] } = Astro.props
 const catCounts = getCategoryCounts()
 const subCounts = getSubcategoryCounts()
 ---
-<Button type="button" id="food-drawer-open" variant="outline" className="mb-4 lg:hidden" aria-controls="food-side" aria-expanded="false">Categories and contents</Button>
+<Button type="button" id="food-drawer-open" variant="ghost" className="self-start rounded-none lg:hidden" aria-controls="food-side" aria-expanded="false">Categories and contents</Button>
 <div id="food-backdrop" class="fixed inset-0 z-40 hidden bg-black/50 lg:hidden" aria-hidden="true"></div>
-<aside id="food-side" aria-label="Food guides navigation" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r bg-background p-4 transition-transform lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:rounded-xl lg:border lg:bg-card">
+<aside id="food-side" aria-label="Food guides navigation" class="fixed inset-y-0 left-0 z-50 w-72 max-w-[calc(100vw-2rem)] -translate-x-full overflow-y-auto overscroll-contain border-r bg-background p-4 transition-transform lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:p-0 lg:pr-4">
   <div class="mb-3 flex items-center justify-between lg:hidden">
     <span class="font-semibold">Menu</span>
-    <Button type="button" id="food-drawer-close" variant="outline" size="sm">Close</Button>
+    <Button type="button" id="food-drawer-close" variant="ghost" size="sm" className="rounded-none">Close</Button>
   </div>
   {toc.length > 0 && (
     <nav aria-label="On this page" class="mb-5">
       <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground">On this page</p>
       <ul class="grid gap-1">
-        {toc.map((t) => (<li><a href={`#${t.id}`} class="block rounded-md px-2 py-1.5 text-sm hover:bg-muted">{t.label}</a></li>))}
+        {toc.map((t) => (<li><a href={`#${t.id}`} class="block rounded-none px-2 py-1.5 text-sm hover:bg-muted">{t.label}</a></li>))}
       </ul>
     </nav>
   )}
@@ -32,14 +32,14 @@ const subCounts = getSubcategoryCounts()
     <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground"><a href={withHubBasePath('/')} class="hover:underline">All food guides</a></p>
     {CATEGORIES.map((c) => (
       <details class="group mb-1" open={c.slug === currentCategory}>
-        <summary class="cursor-pointer rounded-md px-2 py-1.5 text-sm font-medium hover:bg-muted">{c.title} <span class="text-muted-foreground">({catCounts.get(c.slug) ?? 0})</span></summary>
+        <summary class="cursor-pointer rounded-none px-2 py-1.5 text-sm font-medium hover:bg-muted">{c.title} <span class="text-muted-foreground">({catCounts.get(c.slug) ?? 0})</span></summary>
         <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
-          <li><a href={withHubBasePath(categoryPath(c.slug))} aria-current={c.slug === currentCategory && !currentSub ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', c.slug === currentCategory && !currentSub && 'bg-primary text-primary-foreground hover:bg-primary']}>All in {c.title}</a></li>
+          <li><a href={withHubBasePath(categoryPath(c.slug))} aria-current={c.slug === currentCategory && !currentSub ? 'page' : undefined} class:list={['block rounded-none px-2 py-1 text-sm hover:bg-muted', c.slug === currentCategory && !currentSub && 'bg-accent text-accent-foreground hover:bg-accent']}>All in {c.title}</a></li>
           {c.subcategories.map((s) => {
             const n = subCounts.get(`${c.slug}/${s.slug}`) ?? 0
             const active = c.slug === currentCategory && s.slug === currentSub
             return (
-              <li><a href={withHubBasePath(subcategoryPath(c.slug, s.slug))} aria-current={active ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', active && 'bg-primary text-primary-foreground hover:bg-primary']}>{s.title}{n > 0 ? ` (${n})` : ''}</a></li>
+              <li><a href={withHubBasePath(subcategoryPath(c.slug, s.slug))} aria-current={active ? 'page' : undefined} class:list={['block rounded-none px-2 py-1 text-sm hover:bg-muted', active && 'bg-accent text-accent-foreground hover:bg-accent']}>{s.title}{n > 0 ? ` (${n})` : ''}</a></li>
             )
           })}
         </ul>
@@ -50,11 +50,47 @@ const subCounts = getSubcategoryCounts()
 <script is:inline>
   (function () {
     var side = document.getElementById('food-side'), bd = document.getElementById('food-backdrop'), o = document.getElementById('food-drawer-open'), c = document.getElementById('food-drawer-close')
-    if (!side || !o) return
-    function set(v) { side.classList.toggle('-translate-x-full', !v); bd.classList.toggle('hidden', !v); o.setAttribute('aria-expanded', String(v)) }
+    if (!side || !bd || !o || !c) return
+    var desktop = window.matchMedia('(min-width: 64rem)')
+    var opened = false
+    function set(v, restoreFocus) {
+      opened = v && !desktop.matches
+      side.classList.toggle('-translate-x-full', !opened)
+      bd.classList.toggle('hidden', !opened)
+      side.inert = !desktop.matches && !opened
+      o.setAttribute('aria-expanded', String(opened))
+      if (opened) {
+        side.setAttribute('role', 'dialog')
+        side.setAttribute('aria-modal', 'true')
+        c.focus()
+      } else {
+        side.removeAttribute('role')
+        side.removeAttribute('aria-modal')
+        if (restoreFocus && !desktop.matches) o.focus()
+      }
+    }
     o.addEventListener('click', function () { set(true) })
-    c.addEventListener('click', function () { set(false) })
-    bd.addEventListener('click', function () { set(false) })
-    side.querySelectorAll('#food-side nav:first-of-type a').forEach(function (a) { a.addEventListener('click', function () { set(false) }) })
+    c.addEventListener('click', function () { set(false, true) })
+    bd.addEventListener('click', function () { set(false, true) })
+    side.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false, true) }) })
+    document.addEventListener('keydown', function (event) {
+      if (!opened) return
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        set(false, true)
+      } else if (event.key === 'Tab') {
+        var focusable = Array.from(side.querySelectorAll('button, a[href], summary')).filter(function (el) { return el.getClientRects().length > 0 })
+        var first = focusable[0], last = focusable[focusable.length - 1]
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault()
+          last.focus()
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault()
+          first.focus()
+        }
+      }
+    })
+    desktop.addEventListener('change', function () { set(false) })
+    set(false)
   })()
 </script>

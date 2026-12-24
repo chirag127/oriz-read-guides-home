@@ -8,14 +8,14 @@ interface Props {
   hrefs: string[]
 }
 const { currentPage, totalPages, hrefs } = Astro.props
-const link = buttonVariants({ variant: 'outline' })
-const active = buttonVariants({ variant: 'default' })
+const link = `${buttonVariants({ variant: 'ghost' })} rounded-none`
+const active = `${link} bg-accent text-accent-foreground`
 const off = `${link} opacity-50`
 ---
 {totalPages > 1 && (
   <nav aria-label="Pagination" class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t pt-6">
     {currentPage > 1 ? <a href={withHubBasePath(hrefs[currentPage - 2] ?? '/')} class={link}>Previous</a> : <span class={off}>Previous</span>}
-    <ol class="flex items-center gap-1">
+    <ol class="flex min-w-0 flex-wrap items-center gap-1">
       {hrefs.map((h, i) => (
         <li>
           {i + 1 === currentPage

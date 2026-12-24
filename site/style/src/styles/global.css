@@ -1,26 +1,37 @@
 @import '@chirag127/oriz-design/globals.css';
-@source '../../node_modules/@chirag127/oriz-shell/src';
+@import '@chirag127/oriz-shell/shell.css';
 @plugin '@tailwindcss/typography';
 
-@theme inline {
-  --color-chart-1: var(--chart-1);
+/* Keep UI sizing in the kit; only article prose uses its reading treatment. */
+:where(a, button, summary, input):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
 }
 
-:root {
-  --chart-1: oklch(52% 0.15 255);
+:where(article, #side, #search) {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
-.dark {
-  --chart-1: oklch(74% 0.12 255);
+:where(h1, h2, h3, h4) {
+  text-wrap: balance;
 }
 
-/* Same reading size as oriz-finance: 18px text, system sans. */
-html {
-  font-size: 18px;
+#side :where(a, summary) {
+  min-height: 2.75rem;
+  align-content: center;
 }
-body {
-  font-family: var(--font-sans);
-  line-height: 1.6;
+
+@media (min-width: 64rem) {
+  #side :where(a, summary) {
+    min-height: 2.25rem;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(a, button, summary, input):focus-visible {
+    outline-color: Highlight;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -38,6 +49,10 @@ body {
 }
 .oz-prose a {
   overflow-wrap: anywhere;
+}
+.oz-prose pre {
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 /* Glossary toggletip (native Popover API). Centered by default; tethered to the term where supported. */

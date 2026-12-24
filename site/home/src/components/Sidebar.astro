@@ -12,11 +12,12 @@ const { variant, taxonomy } = Astro.props
 const path = Astro.url.pathname
 const here = (href: string) => path === href
 const inside = (slug: string) => path.startsWith(withBase(`/${slug}/`))
-const wrap = 'hidden w-64 shrink-0 self-start lg:sticky lg:top-6 lg:block lg:max-h-[calc(100svh-3rem)] lg:overflow-y-auto my-6 ml-4 sm:ml-6'
+const wrap = 'hidden w-64 min-w-0 shrink-0 self-start lg:block my-6 ml-4 sm:ml-6'
 const link = (active: boolean) =>
   cn(
-    buttonVariants({ variant: active ? 'default' : 'ghost', size: 'sm' }),
-    'h-auto w-full justify-start whitespace-normal py-1.5 text-left',
+    buttonVariants({ variant: 'ghost', size: 'sm' }),
+    'h-auto w-full justify-start whitespace-normal rounded-md py-2 text-left',
+    active && 'bg-accent text-accent-foreground',
   )
 ---
 {variant === 'mobile' ? (
@@ -26,8 +27,8 @@ const link = (active: boolean) =>
         <summary class="cursor-pointer font-semibold">Topics</summary>
         <nav aria-label="Topics (menu)" class="mt-3">
           <ul class="grid gap-1">
-            <li><a href={withBase('/')} class={link(false)}>All posts</a></li>
-            {taxonomy.map((c) => (<li><a href={withBase(`/${c.slug}/`)} class={link(false)}>{c.title} <span class="text-muted-foreground">({c.count})</span></a></li>))}
+            <li><a href={withBase('/')} aria-current={here(withBase('/')) ? 'page' : undefined} class={link(here(withBase('/')))}>All posts</a></li>
+            {taxonomy.map((c) => (<li><a href={withBase(`/${c.slug}/`)} aria-current={here(withBase(`/${c.slug}/`)) ? 'page' : undefined} class={link(inside(c.slug))}>{c.title} <span class="text-muted-foreground">({c.count})</span></a></li>))}
           </ul>
         </nav>
       </details>
@@ -38,10 +39,10 @@ const link = (active: boolean) =>
     <Card size="sm">
       <CardContent>
         <nav aria-label="Topics">
-          <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground"><a href={withBase('/')} class="hover:underline">All posts</a></p>
+          <p class="mb-2 text-sm font-semibold"><a href={withBase('/')} aria-current={here(withBase('/')) ? 'page' : undefined} class={link(here(withBase('/')))}>All posts</a></p>
           {taxonomy.map((c) => (
             <details class="mb-1" open={inside(c.slug)}>
-              <summary class="cursor-pointer rounded-md px-2 py-1.5 text-sm font-medium hover:bg-muted">{c.title}</summary>
+              <summary class="cursor-pointer rounded-md px-2 py-2 text-sm font-medium hover:bg-muted">{c.title}</summary>
               <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
                 <li><a href={withBase(`/${c.slug}/`)} aria-current={here(withBase(`/${c.slug}/`)) ? 'page' : undefined} class={link(here(withBase(`/${c.slug}/`)))}>All {c.title.toLowerCase()} <span class="opacity-70">({c.count})</span></a></li>
                 {c.subcategories.map((s) => {

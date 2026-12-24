@@ -73,7 +73,7 @@ const guide = {
   {...guide}
 >
   <link slot="head" rel="icon" type="image/svg+xml" href={withHubBasePath('/favicon.svg')} />
-  <div class="flex w-full flex-col lg:flex-row lg:gap-8">
+  <div class="food-layout flex min-w-0 w-full flex-col gap-6 lg:flex-row lg:gap-8">
     <CatSidebar currentCategory={currentCategory} currentSub={currentSub} toc={toc} />
     <div class="min-w-0 flex-1">
       {trail.length > 0 && <Breadcrumbs items={trail} />}

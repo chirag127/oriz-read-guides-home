@@ -1,3 +1,4 @@
+import { cn } from '@chirag127/oriz-shell';
 import { Badge } from '@chirag127/oriz-shell/ui/badge';
 import { buttonVariants } from '@chirag127/oriz-shell/ui/button';
 import { ArrowUpRight } from 'lucide-react';
@@ -17,9 +18,9 @@ export function ToolLink({ app, tool, label }: ToolLinkProps) {
       <a
         href={href}
         data-plain-link="true"
-        className={`${buttonVariants({ variant: 'outline', size: 'lg' })} group h-auto w-full justify-between py-3 sm:w-auto`}
+        className={cn(buttonVariants({ variant: 'outline', size: 'lg' }), 'group h-auto min-w-0 w-full max-w-full justify-between whitespace-normal py-3 text-left sm:w-auto')}
       >
-        <span>
+        <span className="min-w-0 flex-1 break-words">
           <Badge variant="secondary" className="mr-2 uppercase tracking-wide">
             Tool
           </Badge>
