@@ -1,6 +1,6 @@
 ---
 import '~/styles/global.css'
-import GuideLayout from '@chirag127/oriz-shell/GuideLayout.astro';
+import GuideLayout from '@chirag127/oriz-astro/GuideLayout.astro';
 import Side from '~/components/Side.astro'
 import { getPosts } from '~/lib/content/load'
 import { activeCategories } from '~/lib/content/query'
@@ -61,7 +61,20 @@ const guide = {
   siteUrl={SITE_URL}
   jsonLd={jsonLd}
   noindex={noindex}
-  name={SITE_NAME}
+  name="Oriz"
+  footer={{
+    home: { label: 'Oriz home', href: 'https://oriz.in/' },
+    name: SITE_NAME,
+    blurb: "Sourced guides on clothes, accessories, jewellery, skincare, grooming and safe shopping in India.",
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    license: 'MIT',
+    sourceHref: 'https://github.com/chirag127',
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+  }}
   homeHref={withBase('/')}
   badge="STY"
   section="Style"

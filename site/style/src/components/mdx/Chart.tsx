@@ -1,4 +1,4 @@
-import { Card } from '@chirag127/oriz-shell/ui/card';
+import { Card } from '@chirag127/oriz-ui/card';
 import { type ChartSpec, formatValue } from '~/lib/chart';
 
 interface ChartProps {

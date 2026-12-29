@@ -1,4 +1,4 @@
-import { Card, CardContent } from '@chirag127/oriz-shell/ui/card';
+import { Card, CardContent } from '@chirag127/oriz-ui/card';
 import { ArrowRight, Wrench } from 'lucide-react';
 import { getTool } from '~/lib/tools';
 

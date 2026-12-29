@@ -1,4 +1,4 @@
-import { Button } from '@chirag127/oriz-shell/ui/button';
+import { Button } from '@chirag127/oriz-ui/button';
 import type { ReactNode } from 'react';
 import { getGlossaryEntry, glossaryAnchor } from '~/lib/glossary';
 import { withBase } from '~/lib/site';
