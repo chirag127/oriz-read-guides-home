@@ -1,4 +1,4 @@
-import { Alert, AlertDescription, AlertTitle } from '@chirag127/oriz-shell/ui/alert';
+import { Alert, AlertDescription, AlertTitle } from '@chirag127/oriz-ui/alert';
 import { Info, Lightbulb, TriangleAlert } from 'lucide-react';
 import type { ReactNode } from 'react';
 

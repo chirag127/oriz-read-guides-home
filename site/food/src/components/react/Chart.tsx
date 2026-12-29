@@ -1,4 +1,4 @@
-import { Button } from '@chirag127/oriz-shell/ui/button';
+import { Button } from '@chirag127/oriz-ui/button';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 
 export interface ChartAxis {

@@ -1,6 +1,6 @@
-import { cn } from '@chirag127/oriz-shell';
-import { Badge } from '@chirag127/oriz-shell/ui/badge';
-import { buttonVariants } from '@chirag127/oriz-shell/ui/button';
+import { cn } from '@chirag127/oriz-ui';
+import { Badge } from '@chirag127/oriz-ui/badge';
+import { buttonVariants } from '@chirag127/oriz-ui/button';
 import { ArrowUpRight } from 'lucide-react';
 import { resolveToolHref } from '@/lib/routes';
 

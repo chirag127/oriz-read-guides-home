@@ -1,7 +1,7 @@
 ---
 import '@/styles/global.css'
-import GuideLayout from '@chirag127/oriz-shell/GuideLayout.astro';
-import Breadcrumbs from '@chirag127/oriz-shell/Breadcrumbs.astro'
+import GuideLayout from '@chirag127/oriz-astro/GuideLayout.astro';
+import Breadcrumbs from '@chirag127/oriz-astro/Breadcrumbs.astro'
 import CatSidebar from '@/components/CatSidebar.astro'
 import { categoryPath, SITE_URL, withHubBasePath } from '@/lib/routes'
 import { FOOD_SITE } from '@/lib/seo'
@@ -57,7 +57,20 @@ const guide = {
   siteUrl={SITE_URL}
   jsonLd={jsonLd}
   noindex={noindex}
-  name="Oriz Food & Cooking"
+  name="Oriz"
+  footer={{
+    home: { label: 'Oriz home', href: 'https://oriz.in/' },
+    name: "Oriz Food & Cooking",
+    blurb: FOOD_SITE.tagline,
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    license: 'MIT',
+    sourceHref: 'https://github.com/chirag127',
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+  }}
   homeHref={withHubBasePath('/')}
   badge="FOOD"
   section="Food"
