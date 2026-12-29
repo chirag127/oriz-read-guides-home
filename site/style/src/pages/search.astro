@@ -9,9 +9,9 @@ import { withBase } from '~/lib/site'
   <div id="search" class="mt-6"></div>
   <noscript><p class="mt-4 text-muted-foreground">Search needs JavaScript. Use the category links in the sidebar instead.</p></noscript>
   <script is:inline src={withBase('/pagefind/pagefind-ui.js')}></script>
-  <script is:inline define:vars={{ base: withBase('/pagefind/') }}>
+  <script is:inline define:vars={{ bundlePath: withBase('/pagefind/') }}>
     window.addEventListener('DOMContentLoaded', function () {
-      new PagefindUI({ element: '#search', baseUrl: base, showSubResults: true, resetStyles: false })
+      new PagefindUI({ element: '#search', bundlePath, baseUrl: '/', showSubResults: true, resetStyles: false })
     })
   </script>
 </BaseLayout>
