@@ -1,5 +1,6 @@
-@import '@chirag127/oriz-design/globals.css';
-@import '@chirag127/oriz-shell/shell.css';
+@import '@chirag127/oriz-theme/globals.css';
+@import '@chirag127/oriz-theme/shell.css';
+@import '@chirag127/oriz-astro/sources.css';
 
 html {
   scroll-padding-top: 1rem;
@@ -22,7 +23,7 @@ html {
 /* Keep comfortable reading text without enlarging the shared shell. */
 .post-prose {
   max-width: 70ch;
-  font-size: 1.125rem;
+  font-size: 1rem;
   line-height: 1.75;
 }
 .post-prose > * + * {

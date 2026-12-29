@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css'
-import GuideLayout from '@chirag127/oriz-shell/GuideLayout.astro';
+import GuideLayout from '@chirag127/oriz-astro/GuideLayout.astro';
 import Sidebar from '../components/Sidebar.astro'
 import { activeTaxonomy, getPosts } from '../../lib/posts'
 import { BASE_PATH, ORIGIN, REPO_URL, SITE_TAGLINE, SITE_URL, withBase } from '../../lib/site'
@@ -50,7 +50,19 @@ const guide = {
   jsonLd={jsonLd}
   noindex={noindex}
   breadcrumbs={breadcrumbs}
-  name="Oriz Home"
+  name="Oriz"
+  footer={{
+    name: "Oriz Home",
+    blurb: SITE_TAGLINE,
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    license: 'MIT',
+    sourceHref: 'https://github.com/chirag127',
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+  }}
   homeHref={`${BASE_PATH}/`}
   badge="HOME"
   section="Home"
