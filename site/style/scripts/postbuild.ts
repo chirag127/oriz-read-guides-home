@@ -1,11 +1,10 @@
 // Runs after `astro build`:
 // 1. Checks that every HTML page points at /blog/style/_astro/ and never at an unprefixed /_astro/.
-// 2. Builds the Pagefind index into out/pagefind/ with result URLs under /blog/style/.
+// 2. Builds site-relative Pagefind URLs; the mounted bundle supplies the deployment base.
 import { existsSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import * as pagefind from 'pagefind';
 
-const BASE_PATH = '/blog/style';
 const out = resolve(process.cwd(), 'out');
 
 if (!existsSync(out)) {
@@ -38,7 +37,7 @@ for (const file of pages) {
   if (!html.includes('data-pagefind-body')) continue;
   const rel = relative(out, file).replaceAll('\\', '/');
   const path = rel === 'index.html' ? '/' : `/${rel.replace(/index\.html$/, '')}`;
-  const added = await index.addHTMLFile({ url: `${BASE_PATH}${path}`, content: html });
+  const added = await index.addHTMLFile({ url: path, content: html });
   if (added.errors.length > 0) throw new Error(`Pagefind ${rel}: ${added.errors.join('; ')}`);
   indexed += 1;
 }

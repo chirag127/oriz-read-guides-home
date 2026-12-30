@@ -1,5 +1,6 @@
 import { Card, CardContent } from '@chirag127/oriz-ui/card';
-import { ArrowRight, Wrench } from 'lucide-react';
+import ArrowRight from 'lucide-react/icons/arrow-right';
+import Wrench from 'lucide-react/icons/wrench';
 import { getTool } from '~/lib/tools';
 
 interface ToolLinkProps {

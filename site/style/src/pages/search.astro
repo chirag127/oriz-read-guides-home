@@ -11,7 +11,7 @@ import { withBase } from '~/lib/site'
   <script is:inline src={withBase('/pagefind/pagefind-ui.js')}></script>
   <script is:inline define:vars={{ bundlePath: withBase('/pagefind/') }}>
     window.addEventListener('DOMContentLoaded', function () {
-      new PagefindUI({ element: '#search', bundlePath, baseUrl: '/', showSubResults: true, resetStyles: false })
+      new PagefindUI({ element: '#search', bundlePath, showSubResults: true, resetStyles: false })
     })
   </script>
 </BaseLayout>

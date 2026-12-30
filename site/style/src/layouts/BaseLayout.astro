@@ -45,6 +45,7 @@ const more = [
   { label: 'Search', href: withBase('/search/') },
   { label: 'All blog hubs', href: 'https://oriz.in/blog/' },
   { label: 'Privacy policy', href: PRIVACY_URL },
+  { label: 'Third-party software notices', href: withBase('/THIRD_PARTY_NOTICES.txt') },
   { label: 'Source code (MIT)', href: REPO_URL },
 ]
 const guide = {
@@ -79,12 +80,13 @@ const guide = {
   badge="STY"
   section="Style"
   nav={nav}
+  search={{ bundlePath: withBase('/pagefind/') }}
   menu={cats}
   blurb="Sourced guides on clothes, accessories, jewellery, skincare, grooming and safe shopping in India."
   sectionTitle="Categories"
   links={cats}
   more={more}
-  credit="General information, not medical, legal or financial advice."
+  credit="General information, not medical, legal or financial advice. Checklist progress and theme preferences may be saved in this browser across visits. Uncheck items to reset them, or clear this site's browser data to remove saved data."
   {...guide}
 >
   <slot name="head" slot="head" />

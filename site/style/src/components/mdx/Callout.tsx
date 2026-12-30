@@ -1,5 +1,7 @@
 import { Alert, AlertDescription, AlertTitle } from '@chirag127/oriz-ui/alert';
-import { Info, Lightbulb, TriangleAlert } from 'lucide-react';
+import Info from 'lucide-react/icons/info';
+import Lightbulb from 'lucide-react/icons/lightbulb';
+import TriangleAlert from 'lucide-react/icons/triangle-alert';
 import type { ReactNode } from 'react';
 
 type CalloutType = 'info' | 'tip' | 'warning';
