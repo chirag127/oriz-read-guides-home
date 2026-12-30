@@ -33,6 +33,7 @@ const oriz = [
 const more = [
   { label: 'Privacy policy', href: `${ORIGIN}/legal/privacy/` },
   { label: 'Help', href: `${ORIGIN}/help/` },
+  { label: 'Third-party software notices', href: withBase('/THIRD_PARTY_NOTICES.txt') },
   { label: 'Source code (MIT)', href: REPO_URL },
 ]
 const guide = {
@@ -73,7 +74,7 @@ const guide = {
   topicsTitle="Oriz"
   topics={oriz}
   more={more}
-  credit="General information, not legal, tax or financial advice."
+  credit="General information, not legal, tax or financial advice. Checklist progress is stored in this browser across visits. Uncheck items to reset them, or clear this site's browser data to remove it."
   {...guide}
 >
   <Sidebar slot="sidebar" variant="desktop" taxonomy={taxonomy} />
