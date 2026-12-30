@@ -4,3 +4,6 @@
 /blog/style/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+/blog/style/THIRD_PARTY_NOTICES.txt
+  Content-Type: text/plain; charset=utf-8
